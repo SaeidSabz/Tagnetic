@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Keyword Tagger — Options</title>
+    <link rel="stylesheet" href="options.css" />
+</head>
+
+<body>
+    <main class="container">
+        <header>
+            <h1>Keyword Tagger</h1>
+            <p class="sub">Create tags and list their keywords. First matching tag wins.</p>
+        </header>
+
+
+        <section id="editor">
+            <div class="row head">
+                <div>Tag name</div>
+                <div>Keywords (comma‑separated)</div>
+                <div></div>
+            </div>
+            <div id="rows"></div>
+
+
+            <div class="actions">
+                <button id="add">＋ Add Tag</button>
+                <button id="save" class="primary">Save</button>
+                <span id="status" aria-live="polite" role="status"></span>
+            </div>
+        </section>
+
+
+        <section class="help">
+            <details>
+                <summary>Tips</summary>
+                <ul>
+                    <li>Separate keywords with commas. Example: <code>stock, bond, dividend</code></li>
+                    <li>Matches are case‑insensitive and ignore punctuation around words.</li>
+                    <li>Order matters. The first matching tag is used for the badge/label.</li>
+                </ul>
+            </details>
+        </section>
+    </main>
+
+
+    <script src="options.js"></script>
+</body>
+
+</html>
